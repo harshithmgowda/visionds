@@ -1,0 +1,34 @@
+name: dsapatterns
+description: "A DSA Patterns Tracker App with iOS-style UI"
+publish_to: 'none'
+
+version: 1.0.1+2
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.0
+  shared_preferences: ^2.2.3
+  url_launcher: ^6.3.0
+  flutter_animate: ^4.5.0
+  percent_indicator: ^4.2.3
+  google_fonts: ^8.1.0
+  http: ^1.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+
+flutter:
+  uses-material-design: true
